@@ -39,8 +39,8 @@ const SORT_OPTIONS: SortOption[] = [
     field: "price",
     order: "desc",
   },
-  { label: "Name: A → Z", value: "name_asc", field: "title", order: "asc" },
-  { label: "Name: Z → A", value: "name_desc", field: "title", order: "desc" },
+  { label: "Name: A - Z", value: "name_asc", field: "title", order: "asc" },
+  { label: "Name: Z - A", value: "name_desc", field: "title", order: "desc" },
 ];
 
 const ListScreen = ({ navigation }: Props) => {
